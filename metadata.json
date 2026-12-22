@@ -1,0 +1,6 @@
+{
+  "name": "Porchlight & Paws",
+  "description": "A cozy 3D isometric crafting and Braille-learning game set at an older home in Winchester, Kentucky, featuring a raccoon maker and Denver the rat terrier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

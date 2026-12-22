@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+  --color-walnut-950: #161310;
+  --color-walnut-900: #1f1b17;
+  --color-walnut-800: #2b2520;
+  --color-walnut-700: #3d342c;
+  --color-walnut-600: #55493e;
+  --color-parchment-50: #faf6ee;
+  --color-parchment-100: #f3ece0;
+  --color-parchment-200: #dfd4be;
+  --color-parchment-300: #c4b59b;
+  --color-amber-glow: #e39a3b;
+  --color-amber-warm: #f0b15a;
+  --color-amber-deep: #b8711d;
+  --color-sage-leaf: #6fa06a;
+  --color-chambray-sky: #6993b3;
+  --color-berry-plum: #b8667d;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #161310;
+    color: #f3ece0;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    touch-action: manipulation;
+  }
+
+  button,
+  [role="button"],
+  [role="checkbox"],
+  a,
+  input,
+  select {
+    font-family: inherit;
+  }
+
+  :focus-visible {
+    outline: 3px solid #f0b15a;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.braille-cell {
+  font-family: "Segoe UI Symbol", "Apple Symbols", "DejaVu Sans", "Atkinson Hyperlegible", sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.sr-only-live {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
